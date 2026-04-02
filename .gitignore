@@ -1,0 +1,7 @@
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+calculadora/.cdi_cache.json
+calculadora/.ipca_cache.json
+.streamlit/
+.claude/
